@@ -32,7 +32,7 @@ const env = {
   appSlug: "wifiguard",
   // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
   // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: "",
+  logoUrl: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663719488989/QChMpBEFPdUkborw.png",
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
@@ -77,7 +77,7 @@ const config: ExpoConfig = {
   },
   android: {
     adaptiveIcon: {
-      backgroundColor: "#E6F4FE",
+      backgroundColor: "#F2EBDD",
       foregroundImage: "./assets/images/android-icon-foreground.png",
       backgroundImage: "./assets/images/android-icon-background.png",
       monochromeImage: "./assets/images/android-icon-monochrome.png",
@@ -106,6 +106,7 @@ const config: ExpoConfig = {
   },
   plugins: [
     "expo-asset",
+    "expo-image",
     "expo-router",
     [
       "expo-audio",
@@ -126,9 +127,9 @@ const config: ExpoConfig = {
         image: "./assets/images/splash-icon.png",
         imageWidth: 200,
         resizeMode: "contain",
-        backgroundColor: "#ffffff",
+        backgroundColor: "#F2EBDD",
         dark: {
-          backgroundColor: "#000000",
+          backgroundColor: "#24231F",
         },
       },
     ],
